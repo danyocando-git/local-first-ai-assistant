@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.homeai.svc</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/user/home-ai/run_portfolio.sh</string>
+    </array>
+
+    <!-- Every day at 08:15 — right after com.homeai.ratings (08:00) so the two
+         Playwright browsers don't launch at the same time -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>8</integer>
+        <key>Minute</key>
+        <integer>15</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/user/home-ai/logs/svc.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/user/home-ai/logs/svc_error.log</string>
+</dict>
+</plist>
