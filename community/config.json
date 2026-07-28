@@ -1,0 +1,15 @@
+{
+  "communities": [
+    {
+      "name": "Example Community",
+      "url": "https://www.community.com/example-community/feed",
+      "slug": "example-community"
+    }
+  ],
+  "watch_authors": [
+    "Author Name 1",
+    "Author Name 2"
+  ],
+  "fetch_interval_hours": 2,
+  "max_posts_per_fetch": 50
+}
