@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────
+#  Home AI — .gitignore
+#  NEVER commit credentials, sessions, local DBs or logs.
+# ─────────────────────────────────────────────────────
+
+# API keys — CRITICAL, never commit
+.env
+
+# Browser sessions (Ratings + Community login)
+ratings/storage_state.json
+community/storage_state.json
+
+# ── Local databases (generated on-site) ──────────────
+ratings/ratings.db
+ratings/portfolio.db
+ratings/svc_all_trades.csv
+ratings/svc_trades_export.xlsx
+community/community.db
+email_rag/db/
+community/db/
+
+# ── Auto-generated state ──────────────────────────────
+alert_state.json
+user_order.json
+*_mbox/
+
+# ── Logs ──────────────────────────────────────────────
+logs/
+
+# ── Python ────────────────────────────────────────────
+venv/
+venv-webui/
+__pycache__/
+
+# ── Claude Code local settings ────────────────────────
+.claude/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── macOS ─────────────────────────────────────────────
+.DS_Store
